@@ -1,0 +1,54 @@
+/* Berryboo — animasi lembut.
+   Prinsip: gerakan kecil, durasi panjang, easing halus, tidak ada putaran/zoom/tirai.
+   Hanya aktif jika <html> punya class "anim" (tidak dipasang bila perangkat memilih "reduce motion"). */
+
+:root{--ease:cubic-bezier(.25,.46,.45,.94)}
+html{scroll-behavior:smooth}
+
+/* ---------- Pindah halaman: fade halus ---------- */
+html.anim main{animation:pageIn .7s var(--ease) backwards}
+html.anim main,html.anim .footer{transition:opacity .35s var(--ease)}
+html.anim.leaving main,html.anim.leaving .footer{opacity:0}
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- Muncul saat scroll: fade + naik sedikit ---------- */
+html.anim .reveal{
+  opacity:0;transform:translateY(16px);
+  transition:opacity 1s var(--ease),transform 1s var(--ease);
+}
+html.anim .reveal.is-in{opacity:1;transform:none}
+
+/* ---------- Header & progress bar ---------- */
+.site-header{transition:box-shadow .4s var(--ease)}
+.site-header.scrolled{box-shadow:0 6px 20px #5b30301a}
+.scroll-progress{position:fixed;top:0;left:0;height:2px;width:100%;z-index:60;
+  background:linear-gradient(90deg,#efc3d1,#d87998);transform-origin:0 50%;transform:scaleX(0);pointer-events:none;
+  transition:transform .15s linear}
+
+/* ---------- Hover lembut ---------- */
+html.anim .product-card,html.anim .coupon-card,html.anim .promise-card,
+html.anim .value-card,html.anim .article-card,html.anim .contact-card{
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+html.anim .product-card:hover,html.anim .coupon-card:hover,html.anim .promise-card:hover,
+html.anim .value-card:hover,html.anim .article-card:hover,html.anim .contact-card:hover{
+  transform:translateY(-3px);box-shadow:0 12px 26px #6c3b4614}
+html.anim .button{transition:transform .35s var(--ease),background .3s,box-shadow .35s}
+html.anim .button:hover{transform:translateY(-1px)}
+html.anim .category-tab{transition:background .3s var(--ease),color .3s var(--ease)}
+html.anim .add-button{transition:transform .3s var(--ease),background .3s,color .3s}
+html.anim .add-button:hover{transform:scale(1.08)}
+
+.main-nav a{position:relative}
+html.anim .main-nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;
+  background:var(--pink);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+html.anim .main-nav a:hover::after,html.anim .main-nav a.active::after{transform:scaleX(1)}
+
+/* bag: denyut kecil saat Add to Bag */
+html.anim .bag-link.bump .cart-count{animation:pulse .7s var(--ease)}
+@keyframes pulse{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+
+/* modal journal */
+html.anim .journal-modal:not([hidden]) .journal-reader{animation:modalIn .5s var(--ease)}
+html.anim .journal-modal:not([hidden]) .journal-modal-backdrop{animation:fadeIn .4s ease}
+@keyframes modalIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
