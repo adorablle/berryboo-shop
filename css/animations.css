@@ -52,3 +52,29 @@ html.anim .journal-modal:not([hidden]) .journal-reader{animation:modalIn .5s var
 html.anim .journal-modal:not([hidden]) .journal-modal-backdrop{animation:fadeIn .4s ease}
 @keyframes modalIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+
+/* ---------- Struk muncul seperti dicetak (sebelum konfirmasi WhatsApp) ----------
+   Urutan: latar memudar -> kertas keluar pelan dari slot -> baris item muncul satu per satu
+   -> total & status muncul -> tombol konfirmasi muncul terakhir. Semua gerak kecil & halus. */
+html.anim .receipt-modal-backdrop{transition:opacity .45s var(--ease)}
+html.anim .receipt-modal:not(.is-open) .receipt-modal-backdrop{opacity:0}
+html.anim .receipt-modal-title,html.anim .receipt-slot{transition:opacity .6s var(--ease),transform .6s var(--ease)}
+html.anim .receipt-modal:not(.is-open) .receipt-modal-title,
+html.anim .receipt-modal:not(.is-open) .receipt-slot{opacity:0;transform:translateY(-10px)}
+
+/* kertas keluar dari slot */
+html.anim .receipt-feed .receipt-paper{transform:translateY(-104%);transition:transform 2.2s cubic-bezier(.22,.61,.36,1) .5s}
+html.anim .receipt-modal.is-open .receipt-feed .receipt-paper{transform:none}
+
+/* isi struk muncul bertahap setelah kertas hampir turun */
+html.anim .receipt-modal:not(.is-open) :is(.receipt-item,.receipt-sum,.receipt-pay,.receipt-status,.receipt-thanks,.receipt-modal-actions,.receipt-modal-note){opacity:0}
+html.anim .receipt-modal.is-open .receipt-item{animation:rcptRow .8s var(--ease) both;animation-delay:calc(1.4s + var(--i,0)*.14s)}
+html.anim .receipt-modal.is-open .receipt-sum{animation:rcptRow .8s var(--ease) both;animation-delay:2.3s}
+html.anim .receipt-modal.is-open .receipt-pay{animation:rcptRow .8s var(--ease) both;animation-delay:2.55s}
+html.anim .receipt-modal.is-open .receipt-status{animation:rcptStamp .9s var(--ease) both;animation-delay:2.8s}
+html.anim .receipt-modal.is-open .receipt-thanks{animation:rcptRow .8s var(--ease) both;animation-delay:3s}
+html.anim .receipt-modal.is-open .receipt-modal-actions,
+html.anim .receipt-modal.is-open .receipt-modal-note{animation:rcptRow .8s var(--ease) both;animation-delay:3.1s}
+@keyframes rcptRow{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes rcptStamp{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}

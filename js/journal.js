@@ -1,29 +1,67 @@
-/* Berryboo — Fruit Journal: article list, topic filter, and in-page reader */
+/* Berryboo — Jurnal Buah: daftar artikel, filter topik, dan pembaca artikel */
 const ARTICLES=[
- {id:"berry-favorites",tag:"Fruit Guide",title:"Get to know your berry favorites",image:"assets/products/strawberry.jpg",read:4,
-  excerpt:"A simple guide to strawberries, blueberries, raspberries, and blackberries, and how to enjoy each one.",
-  cta:["Shop berries","shop.html?category=Berry%20Fruits"],
-  body:["Berries are small, but each one has its own personality. Knowing the difference makes it easier to choose the right berry for the moment.","Strawberries are the sweet, juicy crowd-pleaser. Look for bright red fruit with a fresh green top, and enjoy them on their own, sliced over breakfast, or dipped in something creamy.","Blueberries are gently sweet with a soft pop. They are easy to carry, so they make a great snack on the go or a colorful topping for oats and yogurt.","Raspberries bring a little tang along with their sweetness. They are delicate, so handle them gently and eat them soon after they arrive.","Blackberries are rich and deep in flavor, lovely in smoothies, desserts, or simply by the handful.","A good rule for all berries: keep them cool, keep them dry, and wash them only right before eating."]},
- {id:"tropical-sunshine",tag:"Fresh Ideas",title:"Bring a little sunshine with tropical fruits",image:"assets/products/mango.jpg",read:4,
-  excerpt:"Mango, pineapple, banana, and papaya: sweet, colorful ways to brighten an ordinary day.",
-  cta:["Shop tropical fruits","shop.html?category=Tropical%20Fruits"],
-  body:["Tropical fruits are the easiest way to add a bit of sunshine to the table. They are sweet, fragrant, and wonderful when served chilled.","Sweet mango is delicious sliced, blended into a smoothie, or served with sticky rice. Pineapple adds a refreshing, slightly tangy bite that works well in fruit salads.","Bananas are the everyday hero: perfect for breakfast, baking, or a quick snack. Ripe papaya is soft and mellow, and it is lovely with a squeeze of lime.","For a simple tropical plate, combine mango, pineapple, and papaya, then finish with a little lime juice. Serve cold for the most refreshing result."]},
- {id:"fruit-bowl",tag:"Daily Inspiration",title:"Make your own feel-good fruit bowl",image:"assets/products/fruitbox.jpg",read:3,
-  excerpt:"Mix colors, textures, and flavors for a lovely snack you will want to share.",
-  cta:["Explore fruit bundles","shop.html?category=Fruit%20Bundles"],
-  body:["A great fruit bowl is about balance. Think in colors and textures, and the flavors tend to follow.","Start with a juicy base such as apple, orange, or pineapple. Add something soft like banana or mango, then a handful of berries for color and a little tang.","Cut the pieces to a similar size so every spoonful has a bit of everything. A squeeze of citrus keeps the fruit looking fresh and adds brightness.","Serve it in a pretty bowl, share it with someone you like, and you have a small celebration made from fruit."]},
- {id:"keep-fruit-fresh",tag:"Fruit Tips",title:"How to keep your fruit fresh for longer",image:"assets/products/apple.jpg",read:4,
-  excerpt:"Simple storage habits that help your fruit stay tasty from the day it arrives.",
-  cta:["Shop everyday fruits","shop.html?category=Everyday%20Fruits"],
-  body:["Fresh fruit is at its best when you eat it soon, but a few good habits can help it last.","Check your order when it arrives and set aside the ripest pieces to eat first. Berries should go into the refrigerator, ideally in a shallow container lined with a paper towel.","Apples and oranges are happy in a cool spot or the fridge. Bananas, mangoes, and papayas can ripen at room temperature, and you can move them to the fridge once they are ready to slow things down.","Keep fruit away from direct sunlight, avoid stacking heavy pieces on top of soft ones, and wash fruit just before you eat it rather than ahead of time."]},
- {id:"ripe-picks",tag:"Fruit Guide",title:"How to choose ripe mango, pineapple, and papaya",image:"assets/products/pineapple.jpg",read:3,
-  excerpt:"Look, smell, and gently press: three easy checks for tropical fruit at its sweetest.",
-  cta:["Browse tropical fruits","shop.html?category=Tropical%20Fruits"],
-  body:["Ripeness makes a big difference to flavor, and a few simple checks go a long way.","Mango: a ripe mango smells sweet near the stem and gives slightly when pressed gently. Colour varies by type, so rely on smell and feel more than colour alone.","Pineapple: look for fresh green leaves and a sweet fragrance at the base. A pineapple with no scent is often not ready yet.","Papaya: ripe papaya has a warm golden-orange skin and yields softly to a gentle press. If it is still firm and green, leave it at room temperature for a day or two.","When you order from us, tell us on WhatsApp if you prefer fruit to eat today or fruit to ripen for later. We are happy to note it."]},
- {id:"quick-fruit-treats",tag:"Recipes",title:"Three fruity treats in ten minutes",image:"assets/products/banana.jpg",read:3,
-  excerpt:"No oven, no stress: quick ideas for turning fresh fruit into something special.",
-  cta:["Start shopping","shop.html"],
-  body:["Sometimes you just want a little treat, and fruit makes it easy.","Frozen banana bites: slice a ripe banana, freeze for an hour, and enjoy the creamy, naturally sweet pieces straight from the freezer.","Berry yogurt cups: layer plain yogurt with strawberries and blueberries in a glass. Add a drizzle of honey if you like it sweeter.","Tropical fruit skewers: thread mango, pineapple, and papaya onto skewers and chill. They look cheerful and are perfect for sharing.","Fresh fruit needs very little help, so keep things simple and let the flavor shine."]}
+ {id:"berry-favorites",tag:"Panduan Buah",title:"Kenali berry favoritmu",image:"assets/products/strawberry.jpg",read:6,
+  excerpt:"Panduan sederhana tentang strawberry, blueberry, raspberry, dan blackberry, serta cara menikmati masing-masing.",
+  cta:["Belanja berry","shop.html?category=Berry%20Fruits"],
+  body:["Berry memang kecil, tetapi masing-masing punya karakter sendiri. Dengan mengenalnya, kamu lebih mudah memilih berry yang pas, entah untuk camilan cepat, taburan yang cantik, atau suguhan manis untuk dibagi.",
+  "Strawberry adalah si manis yang juicy dan disukai semua orang. Pilih yang merah cerah dengan tangkai hijau segar dan aroma harum. Strawberry yang merah sampai ke pangkal biasanya sudah matang sempurna. Nikmati langsung, iris di atas sarapan, jadikan jus, atau celup ke yogurt atau cokelat leleh.",
+  "Blueberry rasanya manis lembut dengan sensasi meletup di mulut. Pilih yang gemuk, biru tua, dan berlapis lapisan keperakan tipis, yang merupakan tanda alami kesegarannya. Blueberry mudah dibawa, jadi cocok untuk camilan di perjalanan atau taburan oat, pancake, dan yogurt.",
+  "Raspberry membawa rasa asam segar di samping manisnya. Buahnya rapuh, jadi tangani dengan lembut, jangan ditumpuk terlalu tinggi, dan habiskan tidak lama setelah tiba. Enak dicampur whipped cream, ditabur di atas kue, atau dibekukan sebagai camilan segar di hari yang panas.",
+  "Blackberry kaya rasa, dengan perpaduan manis dan asam yang seimbang. Pilih yang mengilap dan sudah hitam penuh, karena semburat merah menandakan buahnya belum cukup matang. Cocok untuk jus, pencuci mulut, atau dimakan begitu saja.",
+  "Bingung mau coba yang mana dulu? Mulai dari strawberry kalau suka yang manis dan juicy, blueberry kalau suka yang ringan dan praktis, raspberry kalau suka sedikit asam, dan blackberry kalau suka rasa yang lebih dalam. Semangkuk campuran keempatnya adalah cara cantik untuk membandingkan rasanya.",
+  "Aturan umum untuk semua berry: simpan di tempat dingin, jaga tetap kering, dan cuci hanya sebelum dimakan. Simpan di wadah dangkal beralas tisu, buang berry yang sudah lembek sejak awal, dan berry akan tetap segar lebih lama.",
+  "Berry juga bisa membuat makanan sederhana terasa istimewa. Tambahkan segenggam ke oat pagi, campur ke salad dengan sedikit madu, atau bekukan dan pakai sebagai es batu di minuman dingin. Buah kecil, bahagia yang besar."]},
+ {id:"tropical-sunshine",tag:"Ide Segar",title:"Hadirkan sinar matahari lewat buah tropis",image:"assets/products/mango.jpg",read:6,
+  excerpt:"Mangga, nanas, pisang, dan pepaya: cara manis dan berwarna untuk mencerahkan hari biasa.",
+  cta:["Belanja buah tropis","shop.html?category=Tropical%20Fruits"],
+  body:["Buah tropis adalah cara termudah menambahkan sedikit sinar matahari ke meja makan. Rasanya manis, harum, berwarna cerah, dan paling nikmat saat disajikan dingin, cocok untuk siang yang panas.",
+  "Mangga manis enak diiris, dipotong dadu, diblender jadi jus, atau disajikan dengan ketan. Untuk tampilan menarik, sayat kedua sisi buah dari bijinya, gores kotak-kotak, lalu dorong kulitnya ke dalam hingga potongannya mekar seperti bunga. Mangga dingin juga enak jadi taburan yogurt atau es krim.",
+  "Nanas memberi sensasi segar dengan sedikit asam yang cocok untuk salad buah, dipanggang di tusuk sate, atau sekadar disajikan potongan juicy. Nanas matang beraroma manis di bagian pangkal. Rasanya juga cocok dipadukan dengan sedikit cabai dan jeruk nipis untuk camilan yang berani.",
+  "Pisang adalah pahlawan harian: pas untuk sarapan, bahan kue, atau camilan cepat. Pisang matang dengan bintik cokelat adalah yang paling manis, cocok untuk bolu pisang, pancake, atau banana bites beku. Pisang yang masih agak keras lebih pas diiris di atas sereal.",
+  "Pepaya matang lembut dan manis, dan terasa lebih segar dengan perasan jeruk nipis. Rasanya ringan, jadi cocok untuk memulai hari, baik dimakan sendiri maupun dengan sesendok yogurt dan taburan granola.",
+  "Untuk piring tropis sederhana, gabungkan mangga, nanas, dan pepaya, lalu beri sedikit perasan jeruk nipis. Tambahkan beberapa daun mint jika ada. Sajikan dingin agar paling menyegarkan, dan bagikan ke teman atau keluarga.",
+  "Mau merencanakan dari awal? Buah tropis matang di suhu ruang, jadi beli campuran yang sudah matang dan yang masih agak keras. Habiskan yang paling matang dulu, biarkan sisanya matang dalam sehari dua hari. Setelah matang, simpan di kulkas agar tetap prima.",
+  "Bagaimanapun cara menikmatinya, buah tropis mengubah camilan biasa menjadi sesuatu yang ceria. Pilih favoritmu, dinginkan, dan biarkan rasa manisnya bekerja."]},
+ {id:"fruit-bowl",tag:"Inspirasi Harian",title:"Bikin mangkuk buah yang bikin senang",image:"assets/products/fruitbox.jpg",read:5,
+  excerpt:"Padukan warna, tekstur, dan rasa untuk camilan cantik yang ingin kamu bagi.",
+  cta:["Lihat paket buah","shop.html?category=Fruit%20Bundles"],
+  body:["Mangkuk buah yang enak itu soal keseimbangan. Pikirkan warna dan tekstur, maka rasanya biasanya ikut serasi. Ini salah satu cara termudah mengubah buah segar menjadi suguhan yang terasa istimewa.",
+  "Mulailah dengan dasar yang juicy seperti apel, jeruk, atau nanas. Buah-buahan ini awet bentuknya dan memberi kesegaran sebagai tulang punggung mangkuk. Pilih yang padat dan harum agar mangkuknya tetap renyah lebih lama.",
+  "Tambahkan buah lembut seperti pisang, mangga, atau pepaya untuk kontras yang creamy. Lalu beri segenggam berry untuk warna dan rasa asam yang segar. Strawberry, blueberry, dan raspberry tampak cantik di samping buah yang lebih pucat.",
+  "Potong dengan ukuran yang mirip agar setiap sendok berisi sedikit dari semuanya. Potongan dadu atau irisan seukuran sekali suap paling pas, dan potongan yang lebih kecil lebih mudah dibagi serta dinikmati anak-anak.",
+  "Perasan jeruk menjaga buah tetap tampak segar dan menambah kesegaran rasa. Jeruk nipis atau jeruk manis cocok, dan sedikit madu enak jika kamu suka lebih manis. Untuk tekstur ekstra, tambahkan yogurt, granola, atau kacang cincang sesaat sebelum disajikan.",
+  "Jika membuatnya lebih awal, pisahkan buah lunak seperti pisang dan berry dan tambahkan di menit terakhir. Tutup mangkuk dan simpan di kulkas agar semuanya tetap dingin dan renyah.",
+  "Sajikan di mangkuk cantik, bagikan dengan seseorang yang kamu sayang, dan jadilah perayaan kecil dari buah. Cocok untuk sarapan, camilan sore, kumpul bersama teman, atau pencuci mulut setelah makan malam."]},
+ {id:"keep-fruit-fresh",tag:"Tips Buah",title:"Cara menjaga buah tetap segar lebih lama",image:"assets/products/apple.jpg",read:6,
+  excerpt:"Kebiasaan penyimpanan sederhana agar buah tetap enak sejak hari pertama tiba.",
+  cta:["Belanja buah harian","shop.html?category=Everyday%20Fruits"],
+  body:["Buah segar paling nikmat bila dimakan secepatnya, tetapi beberapa kebiasaan baik bisa membuatnya lebih awet. Dengan sedikit perhatian, buahmu bisa tetap enak dan cerah selama beberapa hari.",
+  "Cek pesananmu begitu tiba dan sisihkan buah yang paling matang untuk dimakan lebih dulu. Buah yang terasa agak lunak atau beraroma sangat manis sudah siap, sementara yang lebih keras bisa menunggu sehari dua hari. Mengatur urutan makan membantu agar tidak ada yang terbuang.",
+  "Berry sebaiknya masuk kulkas, idealnya di wadah dangkal yang dialasi tisu untuk menyerap kelembapan. Buang berry yang lembek atau rusak segera, karena satu berry busuk bisa menulari yang lain. Simpan tanpa dicuci sampai siap dimakan.",
+  "Apel dan jeruk nyaman disimpan di tempat sejuk atau kulkas. Apel paling awet di laci sayur kulkas, terpisah dari buah lain, karena apel melepaskan gas alami bernama etilen yang membuat buah di dekatnya cepat matang. Jeruk lebih awet bila ada sirkulasi udara di sekitarnya.",
+  "Pisang, mangga, dan pepaya bisa dimatangkan di suhu ruang, lalu dipindah ke kulkas begitu sudah matang untuk memperlambat proses. Kulit pisang mungkin menggelap di suhu dingin, tetapi daging buahnya tetap baik.",
+  "Jauhkan buah dari sinar matahari langsung dan panas, hindari menumpuk buah berat di atas yang lunak, dan cuci buah sesaat sebelum dimakan, bukan jauh-jauh hari. Kelembapan berlebih adalah penyebab tercepat buah menjadi lembek atau berjamur.",
+  "Buah yang sudah dipotong sebaiknya disimpan di wadah tertutup di kulkas dan dihabiskan dalam satu dua hari. Sedikit perasan jeruk nipis atau lemon pada irisan apel dan pisang membantu menjaga warnanya.",
+  "Jika ada buah yang terlalu matang, jangan dibuang. Blender menjadi jus, haluskan untuk bahan kue, atau bekukan irisannya untuk nanti. Buah yang sangat matang sering justru yang paling manis dan enak untuk olahan."]},
+ {id:"ripe-picks",tag:"Panduan Buah",title:"Cara memilih mangga, nanas, dan pepaya yang matang",image:"assets/products/pineapple.jpg",read:5,
+  excerpt:"Lihat, cium, dan tekan pelan: tiga cek mudah agar buah tropis terasa paling manis.",
+  cta:["Lihat buah tropis","shop.html?category=Tropical%20Fruits"],
+  body:["Kematangan sangat memengaruhi rasa, dan beberapa pengecekan sederhana sangat membantu. Gunakan mata, hidung, dan ujung jari, maka kamu akan lebih sering mendapat buah yang manis.",
+  "Mangga: mangga matang beraroma manis dan harum dekat tangkainya, serta sedikit lunak saat ditekan pelan. Warna kulit berbeda tiap jenis, jadi andalkan aroma dan tekstur, bukan warna saja. Jika masih sangat keras dan tidak beraroma, simpan di suhu ruang beberapa hari. Jika terlalu lembek atau berbau asam, berarti sudah lewat masa terbaiknya.",
+  "Nanas: cari daun yang hijau segar, kulit bersemburat keemasan, dan aroma manis di bagian pangkal. Nanas tanpa aroma sering kali belum siap. Berbeda dengan banyak buah, nanas tidak banyak bertambah manis setelah dipetik, jadi pilih yang sudah harum.",
+  "Pepaya: pepaya matang berkulit oranye keemasan dan lunak saat ditekan pelan. Jika masih keras dan hijau, biarkan di suhu ruang sehari dua hari. Begitu sebagian besar kulit oranye dan terasa agak lunak, pepaya siap dinikmati atau dipindah ke kulkas.",
+  "Tips cepat untuk ketiganya: hindari buah dengan bercak gelap besar, memar dalam, atau bau fermentasi. Noda kecil di kulit itu normal dan tidak selalu memengaruhi rasa di dalam.",
+  "Untuk mempercepat pematangan, taruh buah yang keras di kantong kertas pada suhu ruang dan tambahkan sebuah pisang agar lebih cepat. Untuk memperlambat, simpan buah matang di kulkas.",
+  "Saat memesan di Berryboo, beri tahu kami lewat WhatsApp atau Telegram apakah kamu ingin buah yang siap dimakan hari ini atau yang dimatangkan untuk nanti. Kami dengan senang hati mencatat dan memilihkan yang sesuai."]},
+ {id:"quick-fruit-treats",tag:"Resep",title:"Tiga camilan buah dalam sepuluh menit",image:"assets/products/banana.jpg",read:5,
+  excerpt:"Tanpa oven, tanpa ribet: ide cepat mengubah buah segar menjadi sesuatu yang istimewa.",
+  cta:["Mulai belanja","shop.html"],
+  body:["Kadang kamu hanya ingin camilan kecil, dan buah membuatnya mudah. Tiga ide ini hampir tanpa memasak dan butuh waktu singkat, jadi kamu bisa menikmati yang manis tanpa repot.",
+  "Camilan pisang beku: iris pisang matang menjadi bulat-bulat, tata di piring beralas kertas roti, lalu bekukan satu jam. Nikmati potongan creamy dan manis alami itu langsung dari freezer. Untuk versi spesial, celup ke cokelat leleh sebelum dibekukan dan taburi kacang cincang.",
+  "Gelas yogurt berry: susun yogurt plain dengan irisan strawberry dan blueberry di dalam gelas. Tambahkan sedikit madu jika suka lebih manis, dan sesendok granola untuk kriuk. Buat beberapa sekaligus dan simpan di kulkas untuk sarapan atau camilan praktis.",
+  "Sate buah tropis: tusuk mangga, nanas, dan pepaya ke tusuk sate lalu dinginkan. Tampilannya ceria dan pas untuk dibagi. Perasan jeruk nipis dan sedikit kelapa parut membuatnya tampak seperti hidangan kafe.",
+  "Beberapa tips agar lebih enak: pakai buah yang matang tetapi masih padat, dinginkan semuanya sebelum disajikan, dan potong dengan ukuran sama agar rapi dan nyaman dimakan. Daun mint segar menjadi sentuhan akhir yang cantik.",
+  "Buah segar butuh sedikit bantuan, jadi buat sederhana dan biarkan rasanya bersinar. Pilih favoritmu, luangkan sepuluh menit di dapur, dan bagikan hasilnya dengan orang tersayang."]}
 ];
 
 (function(){
@@ -32,24 +70,24 @@ const ARTICLES=[
   const featured=document.getElementById("journal-featured"),filters=document.getElementById("journal-filters"),
         empty=document.getElementById("journal-empty"),modal=document.getElementById("journal-modal"),
         reader=modal.querySelector(".journal-reader");
-  const topics=["All",...new Set(ARTICLES.map(a=>a.tag))];
-  let active="All",lastFocus=null;
+  const topics=["Semua",...new Set(ARTICLES.map(a=>a.tag))];
+  let active="Semua",lastFocus=null;
 
   const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
   function card(a){
-    return `<article class="article-card journal-card"><button class="journal-card-btn" type="button" data-open="${a.id}" aria-label="Read: ${esc(a.title)}">
+    return `<article class="article-card journal-card"><button class="journal-card-btn" type="button" data-open="${a.id}" aria-label="Baca: ${esc(a.title)}">
       <img src="${a.image}" alt="${esc(a.title)}" loading="lazy">
       <div><p class="eyebrow">${esc(a.tag.toUpperCase())}</p><h3>${esc(a.title)}</h3><p class="muted">${esc(a.excerpt)}</p>
-      <span class="journal-more">${a.read} min read · Read article →</span></div></button></article>`;
+      <span class="journal-more">${a.read} menit baca · Baca artikel →</span></div></button></article>`;
   }
 
   function render(){
     filters.innerHTML=topics.map(t=>`<button class="category-tab${t===active?" active":""}" type="button" data-topic="${esc(t)}" aria-pressed="${t===active}">${esc(t)}</button>`).join("");
-    const list=ARTICLES.filter(a=>active==="All"||a.tag===active);
-    if(active==="All"&&list.length){
+    const list=ARTICLES.filter(a=>active==="Semua"||a.tag===active);
+    if(active==="Semua"&&list.length){
       const f=list[0];
-      featured.innerHTML=`<article class="journal-featured"><img src="${f.image}" alt="${esc(f.title)}"><div><p class="eyebrow">FEATURED · ${esc(f.tag.toUpperCase())}</p><h2>${esc(f.title)}</h2><p class="muted">${esc(f.excerpt)}</p><p class="journal-meta">${f.read} min read</p><button class="button button-primary" type="button" data-open="${f.id}">Read article →</button></div></article>`;
+      featured.innerHTML=`<article class="journal-featured"><img src="${f.image}" alt="${esc(f.title)}"><div><p class="eyebrow">UNGGULAN · ${esc(f.tag.toUpperCase())}</p><h2>${esc(f.title)}</h2><p class="muted">${esc(f.excerpt)}</p><p class="journal-meta">${f.read} menit baca</p><button class="button button-primary" type="button" data-open="${f.id}">Baca artikel →</button></div></article>`;
       grid.innerHTML=list.slice(1).map(card).join("");
     }else{
       featured.innerHTML="";
@@ -65,7 +103,7 @@ const ARTICLES=[
     document.getElementById("reader-img").alt=a.title;
     document.getElementById("reader-tag").textContent=a.tag.toUpperCase();
     document.getElementById("reader-title").textContent=a.title;
-    document.getElementById("reader-meta").textContent=a.read+" min read · Berryboo Fruit Journal";
+    document.getElementById("reader-meta").textContent=a.read+" menit baca · Jurnal Buah Berryboo";
     document.getElementById("reader-content").innerHTML=a.body.map(p=>`<p>${esc(p)}</p>`).join("");
     const cta=document.getElementById("reader-cta");cta.textContent=a.cta[0]+" →";cta.href=a.cta[1];
     modal.hidden=false;document.body.classList.add("modal-open");reader.scrollTop=0;reader.focus();

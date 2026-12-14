@@ -24,7 +24,7 @@ Website toko buah statis menggunakan HTML, CSS, dan JavaScript murni.
 - Add to Bag, ubah jumlah, hapus produk.
 - Keranjang tersimpan di LocalStorage browser.
 - Pencarian produk dan filter kategori.
-- Checkout menyusun detail pesanan dan membuka WhatsApp.
+- Checkout menampilkan struk pembelian (dengan animasi cetak) SEBELUM konfirmasi; WhatsApp baru terbuka setelah pelanggan menekan "Confirm & send to WhatsApp". Keranjang baru dikosongkan setelah konfirmasi.
 - Nomor WhatsApp toko sudah diatur ke `+62 812-3089-4442`.
 - Metode pembayaran: Transfer Bank / E-Wallet dan COD.
 - Mata uang: IDR.

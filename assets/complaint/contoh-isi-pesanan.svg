@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Contoh foto isi pesanan bersama struk">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7f5"/><stop offset="1" stop-color="#f8e7ec"/></linearGradient></defs>
+<rect width="600" height="450" fill="url(#g)"/><circle cx="520" cy="60" r="90" fill="#f5d9e2" opacity=".6"/><circle cx="60" cy="410" r="110" fill="#eaf0e4" opacity=".7"/>
+<ellipse cx="270" cy="352" rx="170" ry="16" fill="#d9bcc6" opacity=".5"/>
+<rect x="355" y="96" width="190" height="262" rx="14" fill="#fff" stroke="#f0e2e6" stroke-width="3"/><text x="450" y="132" text-anchor="middle" font-family="DM Sans,Arial" font-size="16" font-weight="700" fill="#352d30">Struk Pesanan</text>
+<g stroke="#e8d3da" stroke-width="3" stroke-linecap="round"><line x1="375" y1="158" x2="525" y2="158"/><line x1="375" y1="188" x2="500" y2="188"/><line x1="375" y1="218" x2="520" y2="218"/><line x1="375" y1="248" x2="480" y2="248"/></g>
+<line x1="375" y1="280" x2="525" y2="280" stroke="#bf6484" stroke-width="2" stroke-dasharray="6 5"/><text x="375" y="316" font-family="DM Sans,Arial" font-size="17" font-weight="700" fill="#bf6484">Total</text><text x="525" y="316" text-anchor="end" font-family="DM Sans,Arial" font-size="17" font-weight="700" fill="#bf6484">Rp •••</text>
+<circle cx="130" cy="250" r="58" fill="#f2a13a"/><circle cx="118" cy="236" r="14" fill="#f7c36f" opacity=".7"/><path d="M130 192c4-18 20-26 36-22-6 14-20 24-36 22z" fill="#5f9a6c"/>
+<circle cx="250" cy="270" r="48" fill="#d6455d"/><path d="M250 224c0-14 10-22 22-22-2 12-10 20-22 22z" fill="#5f9a6c"/><circle cx="236" cy="258" r="10" fill="#e87a8c" opacity=".7"/>
+<circle cx="225" cy="150" r="34" fill="#f2a13a" opacity=".0"/>
+<path d="M292 190 l20 0 m-8 -8 l8 8 l-8 8" stroke="#bf6484" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="22" y="22" width="92" height="34" rx="17" fill="#fff"/><text x="68" y="45" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#bf6484" letter-spacing="1.5">CONTOH</text>
+<rect x="0" y="392" width="600" height="58" fill="#fff" opacity=".9"/><text x="300" y="428" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#352d30">3. Foto isi pesanan beserta struk</text>
+</svg>

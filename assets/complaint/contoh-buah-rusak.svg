@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Contoh foto buah rusak dari dekat">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7f5"/><stop offset="1" stop-color="#f8e7ec"/></linearGradient></defs>
+<rect width="600" height="450" fill="url(#g)"/><circle cx="520" cy="60" r="90" fill="#f5d9e2" opacity=".6"/><circle cx="60" cy="410" r="110" fill="#eaf0e4" opacity=".7"/>
+<ellipse cx="300" cy="350" rx="170" ry="18" fill="#d9bcc6" opacity=".5"/>
+<path d="M300 110c-70-20-140 20-140 100 0 80 60 140 140 140s140-60 140-140c0-80-70-120-140-100z" fill="#d6455d"/>
+<path d="M300 110c-20-34-60-44-86-30 30 4 52 14 62 34 20-6 24-4 24-4z" fill="#5f9a6c"/><path d="M300 110c18-38 58-50 90-34-32 2-56 16-66 38z" fill="#6aa876"/>
+<ellipse cx="345" cy="240" rx="50" ry="42" fill="#7a3b32"/><ellipse cx="352" cy="244" rx="30" ry="24" fill="#4e2922"/>
+<ellipse cx="225" cy="270" rx="22" ry="16" fill="#9c4a45" opacity=".8"/>
+<g fill="#f5c9d3"><ellipse cx="250" cy="200" rx="4" ry="6"/><ellipse cx="300" cy="190" rx="4" ry="6"/><ellipse cx="270" cy="260" rx="4" ry="6"/><ellipse cx="320" cy="300" rx="4" ry="6"/><ellipse cx="230" cy="320" rx="4" ry="6"/></g>
+<circle cx="470" cy="150" r="52" fill="none" stroke="#bf6484" stroke-width="8"/><line x1="506" y1="188" x2="548" y2="232" stroke="#bf6484" stroke-width="12" stroke-linecap="round"/>
+<path d="M392 214 L440 168" stroke="#bf6484" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="22" y="22" width="92" height="34" rx="17" fill="#fff"/><text x="68" y="45" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="15" font-weight="700" fill="#bf6484" letter-spacing="1.5">CONTOH</text>
+<rect x="0" y="392" width="600" height="58" fill="#fff" opacity=".9"/><text x="300" y="428" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#352d30">1. Foto buah rusak dari dekat</text>
+</svg>
